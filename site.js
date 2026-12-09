@@ -4,7 +4,7 @@
  const menu=document.querySelector('.mobile-menu');
  if(menuButton && menu){
   const close=()=>{menu.hidden=true;menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label',document.documentElement.lang==='it'?'Apri il menu':'Open menu');};
-  menuButton.addEventListener('click',()=>{const isOpen=menuButton.getAttribute('aria-expanded')==='true';menu.hidden=isOpen;menuButton.setAttribute('aria-expanded',String(!isOpen));menuButton.setAttribute('aria-label',isOpen?'Apri il menu':'Chiudi il menu');});
+  menuButton.addEventListener('click',()=>{const isOpen=menuButton.getAttribute('aria-expanded')==='true';menu.hidden=isOpen;menuButton.setAttribute('aria-expanded',String(!isOpen));menuButton.setAttribute('aria-label',isOpen?(document.documentElement.lang==='it'?'Apri il menu':'Open menu'):(document.documentElement.lang==='it'?'Chiudi il menu':'Close menu'));});
   menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));
   document.addEventListener('keydown',ev=>{if(ev.key==='Escape')close();});
  }

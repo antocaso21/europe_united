@@ -49,3 +49,21 @@ html,body{max-width:100%;overflow-x:clip}
 .representative-biography p{color:#eeeaf7;font-size:14px;line-height:1.8;margin:0 0 10px}
 .representative-biography p:last-child{margin-bottom:0}
 @media(max-width:760px){.representative-feature{grid-template-columns:1fr;gap:22px;padding:28px 25px}.representative-biography{border-left:0;border-top:1px solid rgba(255,255,255,.22);padding-left:0;padding-top:20px}}
+
+/* EUROPE UNITED IT | EN — top-right language control, never in the menu */
+.lang-toggle{display:inline-flex;align-items:center;justify-content:center;gap:6px;flex-shrink:0;background:#f3f5f9;border:1px solid #dfe5ec;border-radius:999px;padding:4px 7px;line-height:1;white-space:nowrap;box-shadow:0 2px 6px rgba(13,36,64,.04)}
+.lang-toggle>a,.lang-toggle>.lang-active{min-width:25px;padding:7px 5px;text-align:center;border-radius:999px;font-weight:900;font-size:12px;line-height:1.1;letter-spacing:0;text-decoration:none}
+.lang-toggle>a{color:#1d466d;background:transparent}.lang-toggle>a:hover{background:#e5eaf2}
+.lang-toggle>.lang-active{background:#153455;color:#fff;box-shadow:0 2px 5px rgba(0,0,0,.1)}
+.lang-toggle>.lang-divider{font-size:11px;color:#8998a9;font-weight:600}
+.nav-tools{flex-shrink:0;gap:9px}.desktop-nav{gap:15px}
+.cube-brand-panel{width:100%;margin:12px 0 25px;border:1px solid #e8e5ee;border-radius:23px;background:#fff;box-shadow:0 18px 42px rgba(29,38,77,.06);display:flex;justify-content:center;align-items:center;padding:24px}
+.cube-brand-panel img{display:block;width:min(100%,560px);height:auto;object-fit:contain}
+.cube-footer{display:flex;align-items:center;gap:20px;padding:20px 0 24px;border-top:1px solid #303952}
+.cube-footer img{display:block;object-fit:contain;width:min(230px,40%);height:auto;background:#fff;border-radius:9px;padding:7px}
+.cube-footer p{margin:0;color:#c7cfda;font-size:12px;line-height:1.5}
+.site-en .brand-lockup small{font-size:7.3px}
+@media (max-width:1180px){.desktop-nav{gap:10px}.desktop-nav>a{font-size:11px}.nav-tools{gap:8px}.nav-cta{padding:10px 12px}}
+@media (max-width:1050px){.desktop-nav,.nav-cta{display:none}.menu-btn{display:block}.lang-toggle{order:2}.menu-btn{order:1}}
+@media (max-width:460px){.cube-brand-panel{padding:16px}.cube-footer{gap:12px}.cube-footer img{width:140px}.cube-footer p{font-size:10px}.lang-toggle>a,.lang-toggle>.lang-active{font-size:11px;min-width:21px;padding:6px 3px}.lang-toggle{padding:3px 4px;gap:3px}.brand-lockup small{font-size:6px}.nav{gap:8px}}
+@media (max-width:380px){.brand-lockup small{display:none}.brand-text,.site-en .brand-text{font-size:12px!important}.logo-emblem{width:33px;height:33px}.brand{gap:6px}.menu-btn{width:39px;height:39px}}
